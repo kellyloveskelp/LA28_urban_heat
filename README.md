@@ -1,12 +1,12 @@
-# Measuring Urban Heat for LA28 Olympic Games
+# Quantifying Urban Heat for LA28 Olympic Games
 
 Author: Kelly Morgan
 
-Adapted from: *Working with Environmental Datasets (EDS 220), [Final Assginment](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)*[ ](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)
+Adapted from: *Working with Environmental Datasets (EDS 220), [Final Assignment](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)*[ ](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)
 
 This repository contains an analysis of urban heat using Landsat surface temperature data for the 2028 Summer Olympic and Paralympic Games (LA28) in Los Angeles, CA.
 
-![](https://upload.wikimedia.org/wikipedia/commons/e/e8/2028_Summer_Olympics_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original){fig-align="center"}
+![](https://upload.wikimedia.org/wikipedia/commons/e/e8/2028_Summer_Olympics_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 
 ## Contents
 
