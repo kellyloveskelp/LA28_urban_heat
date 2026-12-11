@@ -4,7 +4,7 @@ Author: Kelly Morgan
 
 Adapted from: *Working with Environmental Datasets (EDS 220), [Final Assginment](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)*[ ](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html)
 
-This repo contains an analysis of urban heat using Landsat surface temperature data for the 2028 Summer Olympic and Paralympic Games (LA28) in Los Angeles, CA.
+This repository contains an analysis of urban heat using Landsat surface temperature data for the 2028 Summer Olympic and Paralympic Games (LA28) in Los Angeles, CA.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/e/e8/2028_Summer_Olympics_Logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original){fig-align="center"}
 
@@ -38,5 +38,5 @@ LA28_urban_heat
 | Reference | Citation | Link |
 |------------------------|------------------------|------------------------|
 | UCLA Luskin Center for Innovation | UCLA Luskin Center for Innovation, “UCLA teams up with USC and civic partners to cool the los angeles region.” UCLA Newsroom, July 16, 2025. | <https://newsroom.ucla.edu/releases/ucla-usc-civic-partners-shade-los-angeles> |
-|  |  |  |
+| NASA Kids | Mansfield, Kyle. "What Is an Urban Heat Island?" NASA Kids, September 24, 2025. | <https://science.nasa.gov/kids/earth/what-is-an-urban-heat-island/.> |
 |  |  |  |
